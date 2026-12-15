@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="100%" role="img" aria-labelledby="title2 desc2">
+  <title id="title2">数据管理用例图</title>
+  <desc id="desc2">管理员通过数据管理用例，包含多个数据处理的子用例</desc>
+  <style>
+    .t1 { font-family: var(--font-sans, "Microsoft YaHei", "PingFang SC", sans-serif); font-size: 15px; fill: #2c2c2c; font-weight: 500; }
+    .t2 { font-family: var(--font-sans, "Microsoft YaHei", "PingFang SC", sans-serif); font-size: 12px; fill: #333; font-weight: 400; }
+    .uc { fill: #f9f9f9; stroke: #888; stroke-width: 0.8; }
+    .line { stroke: #666; stroke-width: 0.8; fill: none; }
+    .inc { stroke: #666; stroke-width: 0.8; fill: none; stroke-dasharray: 4 2; }
+    .actor { stroke: #555; stroke-width: 1; fill: none; }
+    .tag { font-size: 11px; fill: #555; }
+  </style>
+  <text class="t1" x="340" y="32" text-anchor="middle">图 3  数据管理用例图</text>
+  <g transform="translate(85, 190)">
+    <circle class="actor" cx="0" cy="-38" r="14"/>
+    <line class="actor" x1="0" y1="-24" x2="0" y2="18"/>
+    <line class="actor" x1="-22" y1="-6" x2="22" y2="-6"/>
+    <line class="actor" x1="0" y1="18" x2="-20" y2="52"/>
+    <line class="actor" x1="0" y1="18" x2="20" y2="52"/>
+    <text class="t2" x="0" y="72" text-anchor="middle">管理员</text>
+  </g>
+  <ellipse class="uc" cx="300" cy="210" rx="70" ry="22"/><text class="t2" x="300" y="214" text-anchor="middle" dominant-baseline="central">数据管理</text>
+  <g>
+    <ellipse class="uc" cx="540" cy="110" rx="82" ry="18"/><text class="t2" x="540" y="114" text-anchor="middle" dominant-baseline="central">采集房源数据</text>
+    <ellipse class="uc" cx="540" cy="170" rx="82" ry="18"/><text class="t2" x="540" y="174" text-anchor="middle" dominant-baseline="central">合并原始数据</text>
+    <ellipse class="uc" cx="540" cy="230" rx="82" ry="18"/><text class="t2" x="540" y="234" text-anchor="middle" dominant-baseline="central">清洗房源数据</text>
+    <ellipse class="uc" cx="540" cy="290" rx="82" ry="18"/><text class="t2" x="540" y="294" text-anchor="middle" dominant-baseline="central">写入 MySQL</text>
+    <ellipse class="uc" cx="540" cy="350" rx="90" ry="18"/><text class="t2" x="540" y="354" text-anchor="middle" dominant-baseline="central">更新聚合统计</text>
+  </g>
+  <line class="line" x1="115" y1="190" x2="232" y2="210"/>
+  <line class="inc" x1="370" y1="196" x2="460" y2="110"/>
+  <line class="inc" x1="370" y1="204" x2="460" y2="170"/>
+  <line class="inc" x1="370" y1="216" x2="460" y2="230"/>
+  <line class="inc" x1="370" y1="224" x2="460" y2="290"/>
+  <line class="inc" x1="370" y1="230" x2="460" y2="350"/>
+  <text class="tag" x="400" y="148" text-anchor="middle">«include»</text>
+  <text class="tag" x="400" y="192" text-anchor="middle">«include»</text>
+  <text class="tag" x="400" y="236" text-anchor="middle">«include»</text>
+  <text class="tag" x="400" y="276" text-anchor="middle">«include»</text>
+  <text class="tag" x="400" y="324" text-anchor="middle">«include»</text>
+</svg>

@@ -1,0 +1,85 @@
+:root {
+  /* —— 品牌主色：蓝紫渐变（收敛色彩，统一统领）—— */
+  --accent: #38bdf8;        /* 主蓝 */
+  --accent-2: #818cf8;      /* 主紫 */
+  --accent-3: #c084fc;      /* 粉紫点缀 */
+  --gold: #fbbf24;          /* 仅用于「预测 / 未来」语义 */
+  --grad: linear-gradient(135deg, #38bdf8 0%, #818cf8 55%, #c084fc 100%);
+  --grad-soft: linear-gradient(135deg, rgba(56, 189, 248, 0.18), rgba(129, 140, 248, 0.12));
+
+  /* —— 三层深色结构 —— */
+  --bg-nav: #070b16;        /* 顶部导航：深灰黑 */
+  --bg-1: #0b1222;          /* 内容区：次深灰 */
+  --bg-0: #070b16;          /* 最底层 */
+
+  /* —— 卡片：微透亮 + 玻璃拟态 —— */
+  --panel: rgba(148, 163, 184, 0.055);
+  --panel-strong: rgba(148, 163, 184, 0.085);
+  --panel-border: rgba(148, 163, 184, 0.14);
+  --panel-border-strong: rgba(148, 163, 184, 0.26);
+  --glass-fill: rgba(255, 255, 255, 0.055);          /* 玻璃拟态低透白填充 */
+  --glass-stroke: rgba(255, 255, 255, 0.14);          /* 极细白色内描边 */
+  --glass-glow: 0 10px 34px -16px rgba(2, 6, 23, 0.75),
+                0 0 22px -10px rgba(56, 189, 248, 0.22); /* 微弱主色外发光 */
+
+  /* —— 文字层级（标准化）—— */
+  --text-0: #f8fafc;        /* 主标题 / 核心数值 */
+  --text-1: #cbd5e1;        /* 正文 */
+  --text-2: #8a99b3;        /* 辅助说明 / 标签 */
+
+  /* —— 圆角 / 阴影 / 字体 —— */
+  --radius: 18px;
+  --radius-sm: 12px;
+  --radius-xs: 9px;
+  --shadow: 0 10px 30px -12px rgba(2, 6, 23, 0.7);
+  --font: "Inter", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* —— 间距尺度（加大呼吸感）—— */
+  --gap-section: 26px;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #app { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--text-1);
+  /* 极淡网格纹理 + 顶部微亮底部渐暗的径向渐变 + 三层底色 */
+  background-color: var(--bg-1);
+  background-image:
+    repeating-linear-gradient(to right, rgba(148, 163, 184, 0.035) 0 1px, transparent 1px 46px),
+    repeating-linear-gradient(to bottom, rgba(148, 163, 184, 0.035) 0 1px, transparent 1px 46px),
+    radial-gradient(1100px 520px at 50% -6%, rgba(56, 189, 248, 0.12), transparent 62%),
+    radial-gradient(900px 460px at 100% 0%, rgba(192, 132, 252, 0.10), transparent 58%),
+    linear-gradient(180deg, #0b1222 0%, #080d1a 60%, #070b16 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.gradient-text {
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.mono { font-variant-numeric: tabular-nums; font-feature-settings: "tnum"; }
+
+/* 核心数据 / 选中元素的主色发光 */
+.glow-accent { text-shadow: 0 0 14px rgba(56, 189, 248, 0.45); }
+
+/* 下拉选项：暗色背景 + 浅色文字，避免原生下拉白底看不清 */
+select option,
+select optgroup {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+select option:hover,
+select option:focus,
+select option:checked {
+  background-color: #1e293b;
+  color: #ffffff;
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 520" width="100%" role="img" aria-labelledby="title1 desc1">
+  <title id="title1">二手房数据可视化分析系统总体用例图</title>
+  <desc id="desc1">用户参与者与系统各功能用例的关联关系</desc>
+  <style>
+    .t1 { font-family: var(--font-sans, "Microsoft YaHei", "PingFang SC", sans-serif); font-size: 15px; fill: #2c2c2c; font-weight: 500; }
+    .t2 { font-family: var(--font-sans, "Microsoft YaHei", "PingFang SC", sans-serif); font-size: 12px; fill: #333; font-weight: 400; }
+    .uc { fill: #f9f9f9; stroke: #888; stroke-width: 0.8; }
+    .line { stroke: #666; stroke-width: 0.8; fill: none; }
+    .actor { stroke: #555; stroke-width: 1; fill: none; }
+  </style>
+  <text class="t1" x="340" y="32" text-anchor="middle">图 2  二手房数据可视化分析系统总体用例图</text>
+  <g transform="translate(85, 240)">
+    <circle class="actor" cx="0" cy="-38" r="14"/>
+    <line class="actor" x1="0" y1="-24" x2="0" y2="18"/>
+    <line class="actor" x1="-22" y1="-6" x2="22" y2="-6"/>
+    <line class="actor" x1="0" y1="18" x2="-20" y2="52"/>
+    <line class="actor" x1="0" y1="18" x2="20" y2="52"/>
+    <text class="t2" x="0" y="72" text-anchor="middle">用户</text>
+  </g>
+  <g>
+    <ellipse class="uc" cx="320" cy="80" rx="72" ry="18"/><text class="t2" x="320" y="84" text-anchor="middle" dominant-baseline="central">选择城市</text>
+    <ellipse class="uc" cx="320" cy="130" rx="82" ry="18"/><text class="t2" x="320" y="134" text-anchor="middle" dominant-baseline="central">查看总览 KPI</text>
+    <ellipse class="uc" cx="320" cy="180" rx="82" ry="18"/><text class="t2" x="320" y="184" text-anchor="middle" dominant-baseline="central">查看区域分析</text>
+    <ellipse class="uc" cx="320" cy="230" rx="82" ry="18"/><text class="t2" x="320" y="234" text-anchor="middle" dominant-baseline="central">查看小区排行</text>
+    <ellipse class="uc" cx="320" cy="280" rx="82" ry="18"/><text class="t2" x="320" y="284" text-anchor="middle" dominant-baseline="central">查看价格走势</text>
+    <ellipse class="uc" cx="320" cy="330" rx="72" ry="18"/><text class="t2" x="320" y="334" text-anchor="middle" dominant-baseline="central">筛选房源</text>
+    <ellipse class="uc" cx="320" cy="380" rx="82" ry="18"/><text class="t2" x="320" y="384" text-anchor="middle" dominant-baseline="central">查看房源详情</text>
+    <ellipse class="uc" cx="320" cy="430" rx="72" ry="18"/><text class="t2" x="320" y="434" text-anchor="middle" dominant-baseline="central">刷新数据</text>
+    <ellipse class="uc" cx="320" cy="480" rx="82" ry="18"/><text class="t2" x="320" y="484" text-anchor="middle" dominant-baseline="central">导出数据报告</text>
+  </g>
+  <g>
+    <line class="line" x1="105" y1="228" x2="250" y2="80"/>
+    <line class="line" x1="105" y1="228" x2="240" y2="130"/>
+    <line class="line" x1="105" y1="228" x2="240" y2="180"/>
+    <line class="line" x1="105" y1="228" x2="240" y2="230"/>
+    <line class="line" x1="105" y1="228" x2="240" y2="280"/>
+    <line class="line" x1="105" y1="228" x2="250" y2="330"/>
+    <line class="line" x1="105" y1="228" x2="240" y2="380"/>
+    <line class="line" x1="105" y1="228" x2="250" y2="430"/>
+    <line class="line" x1="105" y1="228" x2="240" y2="480"/>
+  </g>
+</svg>

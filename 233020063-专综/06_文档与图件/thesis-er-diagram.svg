@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 620" role="img">
+  <title>二手房数据可视化分析系统 E-R 图</title>
+  <desc>基于项目真实数据库结构绘制的实体-关系图，包含城市、区域、小区、户型、房源、热门户型统计六个实体及其 1:N 关系。</desc>
+  <rect x="0" y="0" width="680" height="620" fill="#ffffff"/>
+  <text x="340" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="500" fill="#042C53">图  二手房数据可视化分析系统 E-R 图</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <g font-family="sans-serif" stroke="#185FA5" stroke-width="1.5" fill="#E6F1FB">
+    <rect x="260" y="44" width="160" height="86" rx="8"/>
+    <rect x="28" y="190" width="170" height="140" rx="8"/>
+    <rect x="28" y="400" width="170" height="170" rx="8"/>
+    <rect x="482" y="190" width="170" height="100" rx="8"/>
+    <rect x="235" y="290" width="210" height="240" rx="8"/>
+    <rect x="482" y="400" width="170" height="170" rx="8"/>
+  </g>
+
+  <g font-family="sans-serif" stroke="#c7d8ee" stroke-width="1">
+    <line x1="260" y1="82" x2="420" y2="82"/>
+    <line x1="28" y1="228" x2="198" y2="228"/>
+    <line x1="28" y1="438" x2="198" y2="438"/>
+    <line x1="482" y1="228" x2="652" y2="228"/>
+    <line x1="235" y1="328" x2="445" y2="328"/>
+    <line x1="482" y1="438" x2="652" y2="438"/>
+  </g>
+
+  <g font-family="sans-serif" text-anchor="middle" font-weight="500" fill="#0C447C">
+    <text x="340" y="72">城市 City</text>
+    <text x="113" y="218">区域 Region</text>
+    <text x="113" y="428">小区 Community</text>
+    <text x="567" y="218">户型 Layout</text>
+    <text x="340" y="318">房源 HouseListing</text>
+    <text x="567" y="428">热门户型统计 StatPopularLayout</text>
+  </g>
+
+  <g font-family="sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#334155">
+    <text x="274" y="104" text-decoration="underline" fill="#791F1F">城市ID (PK)</text>
+    <text x="274" y="122">城市名称</text>
+
+    <text x="42" y="250" text-decoration="underline" fill="#791F1F">区域ID (PK)</text>
+    <text x="42" y="268">区域名称</text>
+    <text x="42" y="286" fill="#185FA5">城市ID (FK)</text>
+    <text x="42" y="304">平均单价</text>
+
+    <text x="42" y="460" text-decoration="underline" fill="#791F1F">小区ID (PK)</text>
+    <text x="42" y="478">小区名称</text>
+    <text x="42" y="496" fill="#185FA5">区域ID (FK)</text>
+    <text x="42" y="514" fill="#185FA5">城市ID (FK)</text>
+    <text x="42" y="532">平均单价</text>
+    <text x="42" y="550">挂牌总量</text>
+    <text x="42" y="568">实拍图URL</text>
+
+    <text x="496" y="250" text-decoration="underline" fill="#791F1F">户型ID (PK)</text>
+    <text x="496" y="268">户型名称</text>
+    <text x="496" y="286" fill="#185FA5">城市ID (FK)</text>
+
+    <text x="249" y="350" text-decoration="underline" fill="#791F1F">房源ID (PK)</text>
+    <text x="249" y="368" fill="#185FA5">小区名称 (FK)</text>
+    <text x="249" y="386" fill="#185FA5">户型名称 (FK)</text>
+    <text x="249" y="404">建筑面积</text>
+    <text x="249" y="422">总价(万元)</text>
+    <text x="249" y="440">单价(元/㎡)</text>
+    <text x="249" y="458" fill="#185FA5">区域名称 (FK)</text>
+    <text x="249" y="476" fill="#185FA5">城市名称 (FK)</text>
+    <text x="249" y="494">实拍图URL</text>
+    <text x="249" y="512">收藏量</text>
+    <text x="249" y="530">浏览量</text>
+
+    <text x="496" y="460" text-decoration="underline" fill="#791F1F">统计ID (PK)</text>
+    <text x="496" y="478" fill="#185FA5">城市名称 (FK)</text>
+    <text x="496" y="496" fill="#185FA5">户型名称 (FK)</text>
+    <text x="496" y="514">挂牌量</text>
+    <text x="496" y="532">平均单价</text>
+    <text x="496" y="550">排名</text>
+  </g>
+
+  <g font-family="sans-serif" stroke="#475569" stroke-width="1.4" fill="none">
+    <line x1="340" y1="130" x2="340" y2="288" marker-end="url(#arrow)"/>
+    <line x1="300" y1="130" x2="115" y2="188" marker-end="url(#arrow)"/>
+    <line x1="380" y1="130" x2="565" y2="188" marker-end="url(#arrow)"/>
+    <line x1="113" y1="330" x2="113" y2="398" marker-end="url(#arrow)"/>
+    <line x1="198" y1="485" x2="236" y2="452" marker-end="url(#arrow)"/>
+    <line x1="565" y1="290" x2="444" y2="348" marker-end="url(#arrow)"/>
+    <polyline points="420,90 652,90 652,400" marker-end="url(#arrow)"/>
+    <line x1="567" y1="290" x2="567" y2="398" marker-end="url(#arrow)"/>
+  </g>
+
+  <g font-family="sans-serif" font-size="12" font-weight="500" fill="#085041">
+    <rect x="288" y="200" width="62" height="18" rx="4" fill="#ffffff" stroke="#9FE1CB"/>
+    <text x="319" y="213" text-anchor="middle">包含 1:N</text>
+    <rect x="180" y="152" width="62" height="18" rx="4" fill="#ffffff" stroke="#9FE1CB"/>
+    <text x="211" y="165" text-anchor="middle">包含 1:N</text>
+    <rect x="408" y="148" width="62" height="18" rx="4" fill="#ffffff" stroke="#9FE1CB"/>
+    <text x="439" y="161" text-anchor="middle">包含 1:N</text>
+    <rect x="120" y="356" width="62" height="18" rx="4" fill="#ffffff" stroke="#9FE1CB"/>
+    <text x="151" y="369" text-anchor="middle">管辖 1:N</text>
+    <rect x="196" y="440" width="62" height="18" rx="4" fill="#ffffff" stroke="#9FE1CB"/>
+    <text x="227" y="453" text-anchor="middle">拥有 1:N</text>
+    <rect x="468" y="312" width="62" height="18" rx="4" fill="#ffffff" stroke="#9FE1CB"/>
+    <text x="499" y="325" text-anchor="middle">拥有 1:N</text>
+    <rect x="486" y="72" width="62" height="18" rx="4" fill="#ffffff" stroke="#9FE1CB"/>
+    <text x="517" y="85" text-anchor="middle">统计 1:N</text>
+    <rect x="575" y="340" width="62" height="18" rx="4" fill="#ffffff" stroke="#9FE1CB"/>
+    <text x="606" y="353" text-anchor="middle">拥有 1:N</text>
+  </g>
+
+  <text x="340" y="606" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">说明：系统采用范式化设计，房源为系统核心实体；城市、区域、小区、户型为维度实体；热门户型统计为基于房源聚合派生的事实表。实际落库时为提升查询性能，对城市/区域/小区/户型名称做了适度冗余存储。</text>
+</svg>

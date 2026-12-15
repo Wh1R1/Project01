@@ -1,0 +1,100 @@
+<svg viewBox="0 0 680 640" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>毕业项目数据查询时序图</title>
+  <desc>用户通过前端查看二手房区域均价的数据交互时序</desc>
+  <style>
+    .participant { font-family: sans-serif; font-size: 12px; font-weight: 500; fill: #2c2c2a; text-anchor: middle; dominant-baseline: central; }
+    .label { font-family: sans-serif; font-size: 11px; fill: #2c2c2a; }
+    .mono { font-family: monospace; font-size: 10px; fill: #5f5e5a; }
+    .note { font-family: sans-serif; font-size: 10.5px; fill: #5f5e5a; }
+    .lifeline { stroke: #b4b2a9; stroke-width: 1; stroke-dasharray: 5,5; fill: none; }
+    .arrow { stroke: #2c2c2a; stroke-width: 1.1; fill: none; marker-end: url(#arrowhead); }
+    .arrow-return { stroke: #5f5e5a; stroke-width: 1.1; fill: none; stroke-dasharray: 4,3; marker-end: url(#arrowhead-return); }
+    .activation { fill: #e6f1fb; stroke: #185FA5; stroke-width: 0.5; }
+    .actor { fill: none; stroke: #2c2c2a; stroke-width: 1.5; }
+    .box { fill: #f1efe8; stroke: #888780; stroke-width: 0.5; }
+  </style>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2c2c2a" stroke="none"/>
+    </marker>
+    <marker id="arrowhead-return" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5f5e5a" stroke="none"/>
+    </marker>
+  </defs>
+
+  <g class="actor">
+    <circle cx="56" cy="18" r="7"/>
+    <line x1="56" y1="25" x2="56" y2="42"/>
+    <line x1="43" y1="31" x2="69" y2="31"/>
+    <line x1="56" y1="42" x2="46" y2="54"/>
+    <line x1="56" y1="42" x2="66" y2="54"/>
+  </g>
+
+  <rect class="box" x="8" y="56" width="96" height="34" rx="6"/>
+  <text class="participant" x="56" y="73">User</text>
+
+  <rect class="box" x="116" y="56" width="96" height="34" rx="6"/>
+  <text class="participant" x="164" y="73">Vue Frontend</text>
+
+  <rect class="box" x="224" y="56" width="96" height="34" rx="6"/>
+  <text class="participant" x="272" y="73">HousingController</text>
+
+  <rect class="box" x="332" y="56" width="96" height="34" rx="6"/>
+  <text class="participant" x="380" y="73">HousingService</text>
+
+  <rect class="box" x="440" y="56" width="96" height="34" rx="6"/>
+  <text class="participant" x="488" y="73">StatRepository</text>
+
+  <rect class="box" x="548" y="56" width="96" height="34" rx="6"/>
+  <text class="participant" x="596" y="73">MySQL</text>
+
+  <line class="lifeline" x1="56" y1="92" x2="56" y2="540"/>
+  <line class="lifeline" x1="164" y1="92" x2="164" y2="540"/>
+  <line class="lifeline" x1="272" y1="92" x2="272" y2="540"/>
+  <line class="lifeline" x1="380" y1="92" x2="380" y2="540"/>
+  <line class="lifeline" x1="488" y1="92" x2="488" y2="540"/>
+  <line class="lifeline" x1="596" y1="92" x2="596" y2="540"/>
+
+  <rect class="activation" x="267" y="160" width="10" height="280" rx="2"/>
+  <rect class="activation" x="375" y="200" width="10" height="200" rx="2"/>
+  <rect class="activation" x="483" y="240" width="10" height="120" rx="2"/>
+  <rect class="activation" x="591" y="280" width="10" height="40" rx="2"/>
+
+  <line class="arrow" x1="56" y1="120" x2="164" y2="120"/>
+  <text class="label" x="110" y="114" text-anchor="middle">1. 选择城市“成都”</text>
+
+  <line class="arrow" x1="164" y1="160" x2="272" y2="160"/>
+  <text class="mono" x="218" y="150" text-anchor="middle">2. GET /api/region/avg-price</text>
+  <text class="mono" x="218" y="138" text-anchor="middle">?city=成都</text>
+
+  <line class="arrow" x1="272" y1="200" x2="380" y2="200"/>
+  <text class="label" x="326" y="194" text-anchor="middle">3. regionAvgPrice("成都")</text>
+
+  <line class="arrow" x1="380" y1="240" x2="488" y2="240"/>
+  <text class="label" x="434" y="230" text-anchor="middle">4. findByCityOrderBy</text>
+  <text class="label" x="434" y="218" text-anchor="middle">ListingCntDesc("成都")</text>
+
+  <line class="arrow" x1="488" y1="280" x2="596" y2="280"/>
+  <text class="mono" x="542" y="270" text-anchor="middle">5. SELECT ... FROM</text>
+  <text class="mono" x="542" y="258" text-anchor="middle">stat_region_avg ...</text>
+
+  <line class="arrow-return" x1="596" y1="320" x2="488" y2="320"/>
+  <text class="label" x="542" y="336" text-anchor="middle">6. 返回结果集</text>
+
+  <line class="arrow-return" x1="488" y1="360" x2="380" y2="360"/>
+  <text class="label" x="434" y="376" text-anchor="middle">7. 返回 List&lt;StatRegionAvg&gt;</text>
+
+  <line class="arrow-return" x1="380" y1="400" x2="272" y2="400"/>
+  <text class="label" x="326" y="416" text-anchor="middle">8. 返回 List&lt;StatRegionAvg&gt;</text>
+
+  <line class="arrow-return" x1="272" y1="440" x2="164" y2="440"/>
+  <text class="label" x="218" y="456" text-anchor="middle">9. 返回 ApiResponse</text>
+  <text class="label" x="218" y="468" text-anchor="middle">&lt;List&lt;StatRegionAvg&gt;&gt;</text>
+
+  <line class="arrow-return" x1="164" y1="488" x2="56" y2="488"/>
+  <text class="label" x="110" y="504" text-anchor="middle">10. 渲染并展示区域均价热力图</text>
+
+  <rect class="box" x="60" y="560" width="560" height="58" rx="6" fill="#f1efe8"/>
+  <text class="note" x="340" y="582" text-anchor="middle">注：其他视图（户型分布、小区排行、月度趋势、房源列表）流程相同，</text>
+  <text class="note" x="340" y="600" text-anchor="middle">仅调用的 api 方法与后端对应 Controller / Service / Repository 不同。</text>
+</svg>

@@ -1,0 +1,436 @@
+{
+  "generated_at": "2026-11-30T18:03:32",
+  "total_records": 30336,
+  "city_count": 47,
+  "by_city": {
+    "上海": 3509,
+    "东莞": 43,
+    "中山": 34,
+    "佛山": 54,
+    "保定": 35,
+    "兰州": 65,
+    "北京": 3180,
+    "南京": 50,
+    "南宁": 32,
+    "南昌": 46,
+    "南通": 55,
+    "厦门": 50,
+    "合肥": 69,
+    "唐山": 32,
+    "嘉兴": 60,
+    "大连": 54,
+    "天津": 2289,
+    "太原": 49,
+    "宁波": 50,
+    "广州": 3622,
+    "廊坊": 68,
+    "徐州": 59,
+    "成都": 3595,
+    "扬州": 34,
+    "昆明": 58,
+    "杭州": 2500,
+    "武汉": 46,
+    "沈阳": 52,
+    "济南": 46,
+    "海口": 54,
+    "深圳": 1196,
+    "温州": 43,
+    "潍坊": 34,
+    "烟台": 42,
+    "珠海": 41,
+    "石家庄": 39,
+    "福州": 44,
+    "绍兴": 48,
+    "苏州": 41,
+    "西安": 57,
+    "贵阳": 43,
+    "郑州": 68,
+    "重庆": 2056,
+    "镇江": 43,
+    "长春": 54,
+    "长沙": 3362,
+    "青岛": 3235
+  },
+  "by_source": {
+    "fang.com": 28000,
+    "lianjia": 2336
+  },
+  "by_batch": {
+    "2026-11-P1": 3394,
+    "2026-11-P2": 17949,
+    "legacy-2026-09-10": 2282,
+    "2026-11-P3": 6657,
+    "legacy-2026-09-09": 54
+  },
+  "with_real_listing_date": 119,
+  "with_build_year": 118,
+  "area_derived_from_price": 2107,
+  "by_city_source_batch": [
+    {
+      "city": "上海",
+      "source_platform": "fang.com",
+      "batch": "2026-11-P1",
+      "records": 1156
+    },
+    {
+      "city": "上海",
+      "source_platform": "fang.com",
+      "batch": "2026-11-P2",
+      "records": 2317
+    },
+    {
+      "city": "上海",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 36
+    },
+    {
+      "city": "东莞",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 43
+    },
+    {
+      "city": "中山",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 34
+    },
+    {
+      "city": "佛山",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 54
+    },
+    {
+      "city": "保定",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 35
+    },
+    {
+      "city": "兰州",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 65
+    },
+    {
+      "city": "北京",
+      "source_platform": "fang.com",
+      "batch": "2026-11-P1",
+      "records": 1127
+    },
+    {
+      "city": "北京",
+      "source_platform": "fang.com",
+      "batch": "2026-11-P2",
+      "records": 2019
+    },
+    {
+      "city": "北京",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 34
+    },
+    {
+      "city": "南京",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 50
+    },
+    {
+      "city": "南宁",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 32
+    },
+    {
+      "city": "南昌",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 46
+    },
+    {
+      "city": "南通",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 55
+    },
+    {
+      "city": "厦门",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 50
+    },
+    {
+      "city": "合肥",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 69
+    },
+    {
+      "city": "唐山",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 32
+    },
+    {
+      "city": "嘉兴",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 60
+    },
+    {
+      "city": "大连",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 54
+    },
+    {
+      "city": "天津",
+      "source_platform": "fang.com",
+      "batch": "2026-11-P3",
+      "records": 2221
+    },
+    {
+      "city": "天津",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 68
+    },
+    {
+      "city": "太原",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 49
+    },
+    {
+      "city": "宁波",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 50
+    },
+    {
+      "city": "广州",
+      "source_platform": "fang.com",
+      "batch": "2026-11-P2",
+      "records": 3564
+    },
+    {
+      "city": "广州",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 58
+    },
+    {
+      "city": "廊坊",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 68
+    },
+    {
+      "city": "徐州",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 59
+    },
+    {
+      "city": "成都",
+      "source_platform": "fang.com",
+      "batch": "2026-11-P1",
+      "records": 1111
+    },
+    {
+      "city": "成都",
+      "source_platform": "fang.com",
+      "batch": "2026-11-P2",
+      "records": 2392
+    },
+    {
+      "city": "成都",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-09",
+      "records": 54
+    },
+    {
+      "city": "成都",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 38
+    },
+    {
+      "city": "扬州",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 34
+    },
+    {
+      "city": "昆明",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 58
+    },
+    {
+      "city": "杭州",
+      "source_platform": "fang.com",
+      "batch": "2026-11-P3",
+      "records": 2454
+    },
+    {
+      "city": "杭州",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 46
+    },
+    {
+      "city": "武汉",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 46
+    },
+    {
+      "city": "沈阳",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 52
+    },
+    {
+      "city": "济南",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 46
+    },
+    {
+      "city": "海口",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 54
+    },
+    {
+      "city": "深圳",
+      "source_platform": "fang.com",
+      "batch": "2026-11-P2",
+      "records": 1159
+    },
+    {
+      "city": "深圳",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 37
+    },
+    {
+      "city": "温州",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 43
+    },
+    {
+      "city": "潍坊",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 34
+    },
+    {
+      "city": "烟台",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 42
+    },
+    {
+      "city": "珠海",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 41
+    },
+    {
+      "city": "石家庄",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 39
+    },
+    {
+      "city": "福州",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 44
+    },
+    {
+      "city": "绍兴",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 48
+    },
+    {
+      "city": "苏州",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 41
+    },
+    {
+      "city": "西安",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 57
+    },
+    {
+      "city": "贵阳",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 43
+    },
+    {
+      "city": "郑州",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 68
+    },
+    {
+      "city": "重庆",
+      "source_platform": "fang.com",
+      "batch": "2026-11-P3",
+      "records": 1982
+    },
+    {
+      "city": "重庆",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 74
+    },
+    {
+      "city": "镇江",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 43
+    },
+    {
+      "city": "长春",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 54
+    },
+    {
+      "city": "长沙",
+      "source_platform": "fang.com",
+      "batch": "2026-11-P2",
+      "records": 3310
+    },
+    {
+      "city": "长沙",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 52
+    },
+    {
+      "city": "青岛",
+      "source_platform": "fang.com",
+      "batch": "2026-11-P2",
+      "records": 3188
+    },
+    {
+      "city": "青岛",
+      "source_platform": "lianjia",
+      "batch": "legacy-2026-09-10",
+      "records": 47
+    }
+  ]
+}

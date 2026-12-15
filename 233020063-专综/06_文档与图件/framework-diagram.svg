@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 716" width="100%" role="img">
+ <title>二手房数据可视化分析系统总体框架设计图</title>
+ <desc>自顶向下五层架构：数据源层、数据采集层、数据处理与存储层、后端服务层、前端展示层，底部为运行环境条，数据自上而下流转。</desc>
+ <defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+   <path d="M2 1L8 5L2 9" fill="none" stroke="#5F5E5A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+ </defs>
+
+ <text x="340" y="40" text-anchor="middle" font-size="15" font-weight="500" fill="#1e293b">二手房数据可视化分析系统</text>
+ <text x="340" y="62" text-anchor="middle" font-size="13" font-weight="400" fill="#64748b">总体框架设计图 · 毕业项目</text>
+
+ <g>
+  <rect class="box" x="90" y="90" width="500" height="78" rx="12" stroke-width="0.5" fill="#F1EFE8"/>
+  <rect x="90" y="104" width="5" height="50" rx="2.5" fill="#534AB7"/>
+  <text x="112" y="116" font-size="14" font-weight="500" fill="#3C3489">1 · 数据源层</text>
+  <text x="112" y="140" font-size="12" font-weight="400" fill="#5F5E5A">• 链家网二手房挂牌信息（覆盖 47 城）</text>
+  <text x="112" y="160" font-size="12" font-weight="400" fill="#5F5E5A">• 字段：小区 / 户型 / 面积 / 总价·单价 / 区域 / 实拍图</text>
+ </g>
+ <line x1="340" y1="170" x2="340" y2="194" stroke="#5F5E5A" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+ <g>
+  <rect class="box" x="90" y="196" width="500" height="98" rx="12" stroke-width="0.5" fill="#F1EFE8"/>
+  <rect x="90" y="210" width="5" height="70" rx="2.5" fill="#534AB7"/>
+  <text x="112" y="222" font-size="14" font-weight="500" fill="#3C3489">2 · 数据采集层</text>
+  <text x="112" y="246" font-size="12" font-weight="400" fill="#5F5E5A">• Playwright 自动化爬虫（Python）</text>
+  <text x="112" y="266" font-size="12" font-weight="400" fill="#5F5E5A">• 多城市首页 + 多排序放大样本，规避反爬</text>
+  <text x="112" y="286" font-size="12" font-weight="400" fill="#5F5E5A">• 落盘 raw.json → 合并为 JSONL 原始数据</text>
+ </g>
+ <line x1="340" y1="296" x2="340" y2="310" stroke="#5F5E5A" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+ <g>
+  <rect class="box" x="90" y="312" width="500" height="98" rx="12" stroke-width="0.5" fill="#F1EFE8"/>
+  <rect x="90" y="326" width="5" height="70" rx="2.5" fill="#534AB7"/>
+  <text x="112" y="338" font-size="14" font-weight="500" fill="#3C3489">3 · 数据处理与存储层</text>
+  <text x="112" y="362" font-size="12" font-weight="400" fill="#5F5E5A">• Python 管线：combine_raw 合并 → ingest.py 清洗聚合</text>
+  <text x="112" y="382" font-size="12" font-weight="400" fill="#5F5E5A">• pymysql 入库 MySQL housing 库</text>
+  <text x="112" y="402" font-size="12" font-weight="400" fill="#5F5E5A">• 表：house_listing · stat_popular_layout 等</text>
+ </g>
+ <line x1="340" y1="412" x2="340" y2="426" stroke="#5F5E5A" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+ <g>
+  <rect class="box" x="90" y="428" width="500" height="98" rx="12" stroke-width="0.5" fill="#F1EFE8"/>
+  <rect x="90" y="442" width="5" height="70" rx="2.5" fill="#534AB7"/>
+  <text x="112" y="454" font-size="14" font-weight="500" fill="#3C3489">4 · 后端服务层</text>
+  <text x="112" y="478" font-size="12" font-weight="400" fill="#5F5E5A">• Spring Boot（Java 17，端口 8081）</text>
+  <text x="112" y="498" font-size="12" font-weight="400" fill="#5F5E5A">• REST API：cities / community/top10 / region / trend</text>
+  <text x="112" y="518" font-size="12" font-weight="400" fill="#5F5E5A">• layout/popular；@CrossOrigin 跨域访问控制</text>
+ </g>
+ <line x1="340" y1="528" x2="340" y2="542" stroke="#5F5E5A" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+ <g>
+  <rect class="box" x="90" y="544" width="500" height="98" rx="12" stroke-width="0.5" fill="#F1EFE8"/>
+  <rect x="90" y="558" width="5" height="70" rx="2.5" fill="#534AB7"/>
+  <text x="112" y="570" font-size="14" font-weight="500" fill="#3C3489">5 · 前端展示层</text>
+  <text x="112" y="594" font-size="12" font-weight="400" fill="#5F5E5A">• Vue3 + Vite + ECharts 5 单页应用</text>
+  <text x="112" y="614" font-size="12" font-weight="400" fill="#5F5E5A">• 四视图：总览 / 分析 / 区域 / 小区排行</text>
+  <text x="112" y="634" font-size="12" font-weight="400" fill="#5F5E5A">• KPI 卡 · 趋势图 · 玫瑰图 · 量价气泡 · 实拍图</text>
+ </g>
+
+ <g>
+  <rect x="90" y="656" width="500" height="40" rx="10" stroke-width="0.5" fill="#E6F1FB" stroke="#378ADD"/>
+  <text x="340" y="680" text-anchor="middle" font-size="12" font-weight="400" fill="#0C447C">运行环境：WSL2 Ubuntu（MySQL · 后端） ｜ Windows 浏览器 + HeidiSQL（127.0.0.1:3306）</text>
+ </g>
+</svg>
